@@ -1,0 +1,21 @@
+# بناء
+build/
+.gradle/
+*.apk
+*.aab
+!releases/.gitkeep
+
+# إعدادات محلية وأسرار: لا تُرفع أبداً
+local.properties
+signing/
+*.jks
+*.keystore
+keystore.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+captures/
+.cxx/
+.kotlin/
